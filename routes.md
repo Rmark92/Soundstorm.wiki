@@ -21,7 +21,7 @@
 
 ## Frontend Routes
 
-* ``/``
+* ``/`` - splash page
 * ``/login``
 * ``/signup``
 * ``/charts`` - home page
