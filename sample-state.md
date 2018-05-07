@@ -2,7 +2,7 @@
 { entities: {
    tracks: {
      1: { id: 1,
-          title: 'Mirror Mau',
+          title: 'Mirror Maru',
           url: 'http://sample_track_url',
           trackImageURL: 'http://cool_track_artwork',
           commentIds: [1, 2],
