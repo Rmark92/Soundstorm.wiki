@@ -6,3 +6,4 @@ Welcome to the Soundstorm wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
++ [Routes](routes)
