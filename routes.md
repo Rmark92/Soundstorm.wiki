@@ -27,5 +27,5 @@
 * ``/charts`` - home page
 * ``/users/:userId`` - user show page
 * ``/tracks/new`` - new track form
-* ``/tracks/:trackId/edit - edit track
+* ``/tracks/:trackId/edit`` - edit track
 * ``/tracks/:trackId`` - track show page
