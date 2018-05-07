@@ -14,7 +14,7 @@
 
 ## ****TrackPlayer****
 * `TrackPlayerContainer` + `TrackPlayer`
-  * State: `player`, `tracks[currentTrack[:id]]`
+  * State: `currentTrack`, `tracks[currentTrack[:id]]`
 
 ## ****Session****
 * `SessionFormContainer` + `SessionForm`
@@ -30,11 +30,11 @@
 
 * TrackIndexItemContainer + TrackIndexItem
   * Route: `/#/tracks`, `/#/users/:id`, `/#/users/:id/likes`, `/#/playlists/:id`
-  * State: `tracks[:id]`, `player`
+  * State: `tracks[:id]`, `currentTrack`
 
 * `TrackShowContainer` + `TrackShow`
   * Route: `/#/tracks/:id`
-  * State: `tracks[:id]`, `users[:id]`, `player`
+  * State: `tracks[:id]`, `users[:id]`, `currentTrack`
   * Components:
     * `CommentFormContainer` + `CommentForm`
     * `CommentIndexContainer` + `CommentIndex`
