@@ -6,8 +6,8 @@
 | username      | string      |   not null, unique, indexed |
 | password | string      |    not null |
 | session_token | string | not null|
-| profile_image_url | string | not null |
-| background_image_url | string | not null |
+| profile_image_url | string | |
+| background_image_url | string | |
 
 ### Tracks
 
@@ -16,7 +16,7 @@
 | id      | integer | primary key |
 | title      | string      |   not null |
 | artist_id | integer      |    not null, foreign key on users(id) |
-| track_image_url | string | not null |
+| track_image_url | string | |
 | track_url | string | not null |
 
 ### Comments
